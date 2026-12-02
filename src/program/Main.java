@@ -35,7 +35,7 @@ public class Main {
     }
 
     static void cadastrarProduto() {
-        System.out.println(produtoService.listarCategorias());
+        System.out.println("Categorias: "  + produtoService.listarCategorias());
         System.out.print("Nome da categoria: ");
         String categoria = sc.next().toUpperCase();
         System.out.print("Nome do produto: ");
@@ -48,7 +48,7 @@ public class Main {
     }
 
     static Produto consultarProduto() {
-        System.out.println(produtoService.listarCategorias());
+        System.out.println("Categorias: " + produtoService.listarCategorias());
         System.out.print("Nome da categoria: ");
         String categoria = sc.next().trim().toUpperCase();
         System.out.println(produtoService.listarProdutosDaCategoria(categoria));
@@ -58,7 +58,7 @@ public class Main {
     }
 
     static Produto atualizarProduto() {
-        System.out.println(produtoService.listarCategorias());
+        System.out.println("Categorias: " + produtoService.listarCategorias());
         System.out.print("Nome da categoria: ");
         String categoria = sc.next();
         System.out.println(produtoService.listarProdutosDaCategoria(categoria));
