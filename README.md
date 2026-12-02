@@ -1,1 +1,1 @@
-batata frita A3 EDA
+A3 EDA
