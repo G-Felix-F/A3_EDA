@@ -11,4 +11,5 @@ public interface ProdutoService {
     Produto atualizarProduto(String categoria, String nome, Produto produto);
     List<String> listarCategorias();
     List<String> listarProdutosDaCategoria(String categoria);
+    List<String> localizarProdutos(String termo);
 }

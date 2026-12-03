@@ -2,47 +2,23 @@ package entities;
 
 public class Produto {
     private String nome;
-    private Double preco;
-    private Double quantidade;
+    private double preco;
 
     public Produto() {}
 
-    public Produto(String nome, Double preco, Double quantidade) {
+    public Produto(String nome, double preco) {
         this.nome = nome;
         this.preco = preco;
-        this.quantidade = quantidade;
     }
 
-    public String getNome() {
-        return nome;
-    }
+    public String getNome() { return nome; }
+    public void setNome(String nome) { this.nome = nome; }
+
+    public double getPreco() { return preco; }
+    public void setPreco(double preco) { this.preco = preco; }
 
     @Override
     public String toString() {
-        return "Produto{" +
-                "nome='" + nome + '\'' +
-                ", preco=" + preco +
-                ", quantidade=" + quantidade +
-                '}';
-    }
-
-    public void setNome(String nome) {
-        this.nome = nome;
-    }
-
-    public Double getPreco() {
-        return preco;
-    }
-
-    public void setPreco(Double preco) {
-        this.preco = preco;
-    }
-
-    public Double getQuantidade() {
-        return quantidade;
-    }
-
-    public void setQuantidade(Double quantidade) {
-        this.quantidade = quantidade;
+        return String.format("%s | R$ %.2f", nome, preco);
     }
 }
