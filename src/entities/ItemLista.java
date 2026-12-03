@@ -4,9 +4,9 @@ public class ItemLista {
     private static final double EPS = 1e-9;
 
     private final Produto produto;
-    private double quantidade;          // quantidade planejada
-    private double quantidadeComprada;  // quanto já foi comprado
-    private double valorGasto;          // quanto já foi pago de fato
+    private double quantidade;
+    private double quantidadeComprada;
+    private double valorGasto;
 
     public ItemLista(Produto produto, double quantidade) {
         this.produto = produto;

@@ -101,11 +101,14 @@ public class Main {
     }
 
     static void consultarProduto() {
+        String termo = lerTexto("Buscar produto (parte do nome, Enter para escolher por categoria): ");
+        if (termo.isEmpty()) {
             String categoria = escolherCategoria();
             System.out.println(produtoService.listarProdutosDaCategoria(categoria));
             System.out.println(produtoService.consultarProduto(categoria, lerTexto("Nome do produto: ")));
-
-        List<String> achados = produtoService.localizarProdutos(categoria);
+            return;
+        }
+        List<String> achados = produtoService.localizarProdutos(termo);
         if (achados.isEmpty()) System.out.println("Nenhum produto encontrado.");
         achados.forEach(System.out::println);
     }

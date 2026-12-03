@@ -3,7 +3,6 @@ package entities;
 import java.util.LinkedList;
 import java.util.List;
 
-/** Nota de uma sessão de compra. */
 public class Pedido {
     private final List<ItemCompra> itens = new LinkedList<>();
 
